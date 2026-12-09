@@ -1,5 +1,5 @@
 // Set this once the app is live; the "Coming soon" buttons become real App Store links.
-const APP_STORE_URL = "";
+const APP_STORE_URL = "https://apps.apple.com/in/app/nook-cranny-home-inventory/id6826480665";
 
 document.documentElement.classList.add("js");
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
